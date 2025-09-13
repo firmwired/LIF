@@ -1,0 +1,9 @@
+/lif_neuron_simulation.png
+/.venv/
+/.vscode/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+env/
+venv/
